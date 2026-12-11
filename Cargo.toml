@@ -1,0 +1,19 @@
+[package]
+name = "nestrs-mapped-types"
+version = "0.1.2"
+edition = "2024"
+description = "Rust port of @nestjs/mapped-types metadata helpers."
+license = "MIT"
+exclude = ["target/", "target-*/", "*-upstream/", "**/target/", "**/target-*/"]
+readme = "README.md"
+repository = "https://github.com/nestrust/nestrs-mapped-types"
+homepage = "https://github.com/nestrust/nestrs-mapped-types"
+documentation = "https://docs.rs/nestrs-mapped-types"
+
+[lib]
+name = "mapped_types"
+
+[dependencies]
+indexmap = { version = "2", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
